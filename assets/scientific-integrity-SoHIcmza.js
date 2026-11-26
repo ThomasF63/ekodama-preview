@@ -1,0 +1,1 @@
+import{j as t}from"./index-D5E_ysqC.js";import{S as o}from"./ScientificIntegrityPage-DiVoI0Rt.js";import"./CTASection-SJ-X0fWF.js";import"./MotionReveal-eoegSIG8.js";import"./Hero-DoyLOrjx.js";import"./SectionHeading-DRAq9whT.js";const s=()=>t.jsx(o,{});export{s as component};

@@ -1,0 +1,1 @@
+import{j as o}from"./index-D5E_ysqC.js";import{E as t}from"./EkodamaLabPage-DQ_Shrui.js";import"./Hero-DoyLOrjx.js";import"./arrow-up-right--aKMq1a6.js";import"./CTASection-SJ-X0fWF.js";import"./MotionReveal-eoegSIG8.js";import"./SectionHeading-DRAq9whT.js";import"./ImageProvenanceNote-BWksNVFI.js";const x=()=>o.jsx(t,{});export{x as component};

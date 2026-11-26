@@ -1,0 +1,1 @@
+import{j as o}from"./index-D5E_ysqC.js";import{P as t}from"./ProjectsPage-BSeGdiNa.js";import"./CTASection-SJ-X0fWF.js";import"./MotionReveal-eoegSIG8.js";import"./Hero-DoyLOrjx.js";import"./ProjectCard-jYjmimd6.js";import"./SurveyGlyphs-DnCo4XEo.js";import"./map-pin-FRl3tPgq.js";import"./SectionHeading-DRAq9whT.js";const x=()=>o.jsx(t,{});export{x as component};

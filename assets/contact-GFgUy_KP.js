@@ -1,0 +1,1 @@
+import{j as o}from"./index-D5E_ysqC.js";import{C as t}from"./ContactPage-rch4ACtp.js";import"./SectionHeading-DRAq9whT.js";import"./MotionReveal-eoegSIG8.js";const s=()=>o.jsx(t,{});export{s as component};
